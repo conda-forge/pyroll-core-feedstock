@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyroll-core
-  version: "3.1.19"
+  version: "3.1.20"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyroll_core-${{ version }}.tar.gz
-  sha256: 41ff4fb7c40451e621f521d5d9a57272bea81fba855698bb7d4994d151bf3077
+  sha256: 3be201e5d1ffb496140b566e1ba2cddede6521a795771a7674ca007f90242b69
 
 build:
   number: 0
